@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Aster Cafe | TD-TPL-271</title>
+<meta name="description" content="Contact page for Aster Cafe, a premium Restaurant Website template (TD-TPL-271). Sample content with working front-end demo interactions.">
+<meta name="theme-color" content="#0E1118">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top" class="page-contact cat-hospitality style-glass anim-wipe cards-sharp btns-soft pattern-aurora density-airy " data-template="TD-TPL-271" data-page="contact" data-cat="hospitality" data-mobile="drawer">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="pattern-layer" aria-hidden="true"></div>
+<header class="site-header header--pill">
+
+<div class="header__inner container-wide">
+<a class="brand" href="../index.html" aria-label="Aster Cafe home"><span class="brand__mark" aria-hidden="true">AC</span><span class="brand__name">Aster Cafe</span></a>
+<nav class="primary-nav" aria-label="Primary"><ul class="nav-list"><li><a href="../index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+<div class="header__actions"><a class="btn btn--primary btn--sm header__cta" href="contact.html#booking">Book now <svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav"><span class="nav-toggle__bars" aria-hidden="true"></span><span class="sr-only">Open menu</span></button></div>
+</div>
+<div class="nav-panel" id="mobile-nav" aria-label="Mobile navigation">
+<p class="kicker">Menu</p>
+<ul class="nav-panel__links"><li><a href="../index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+<div class="nav-panel__actions"><a class="btn btn--primary" href="contact.html#booking">Book now</a><a class="btn btn--ghost" href="contact.html">Contact us</a></div>
+<div class="nav-panel__contact"><a href="mailto:hello@aster.example">hello@aster.example</a><a href="tel:+12025550171">+1 (202) 555-0171</a><p class="hint">Demo contact details for this template.</p></div>
+</div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container-wide"><div class="page-hero__inner"><div><nav aria-label="Breadcrumb"><ol class="breadcrumb"><li aria-current="page">Contact</li></ol></nav><p class="kicker">Contact &amp; booking</p><h1>Book a table.</h1><p>Choose a date and time, or send a note. This is a fictional contact page; the booking and message forms are front-end demos.</p></div></div></div></section><section class="section" id="booking" style="padding-top:1.5rem"><div class="container-wide"><div class="split split--top"><div><div class="form-card" data-reveal>
+<h2 style="font-size:1.7rem;margin-bottom:.4rem">Book a table</h2>
+<p class="muted small">Choose a date and time. This is a demonstration: no real booking is created and no data leaves your browser.</p>
+<form data-form="booking" novalidate class="mt-2">
+<div class="form-grid">
+<div class="field"><label for="f-name-2455">Full name *</label><input id="f-name-2455" name="name" type="text" placeholder="Your name" required autocomplete="name"><p class="field__error"></p></div>
+<div class="field"><label for="f-email-2456">Email address *</label><input id="f-email-2456" name="email" type="email" placeholder="you@example.com" required autocomplete="email"><p class="field__error"></p></div>
+<div class="field"><label for="f-date-2457">Preferred date *</label><input id="f-date-2457" name="date" type="date" placeholder="" required value="2027-04-12"><p class="field__error"></p></div>
+<div class="field"><label for="f-party-2458">Dish *</label><select id="f-party-2458" name="party" required><option value="1">1 person</option><option value="2">2 people</option><option value="3">3 people</option><option value="4">4 people</option><option value="5">5 people</option><option value="6">6 people</option><option value="7+">7 or more</option></select><p class="field__error"></p></div>
+<div class="field field--full"><label for="f-time-2459">Preferred time *</label><select id="f-time-2459" name="time" required><option value="9:00 am">9:00 am</option><option value="11:30 am">11:30 am</option><option value="2:00 pm">2:00 pm</option><option value="4:30 pm">4:30 pm</option><option value="7:00 pm">7:00 pm</option></select><p class="field__error"></p></div>
+</div>
+<p class="field-label">Or pick a time slot</p>
+<div class="slot-group mt-1" data-slot-group data-input="slot-time-hidden"><span class="sr-only">Time slots</span><button class="chip" type="button" data-slot="9:00 am" aria-pressed="false">9:00 am</button><button class="chip" type="button" data-slot="11:30 am" aria-pressed="false">11:30 am</button><button class="chip" type="button" data-slot="2:00 pm" aria-pressed="false">2:00 pm</button><button class="chip" type="button" data-slot="4:30 pm" aria-pressed="false">4:30 pm</button><button class="chip" type="button" data-slot="7:00 pm" aria-pressed="false">7:00 pm</button></div>
+<input type="hidden" id="slot-time-hidden" name="slot_demo" value="">
+<div class="field field--full"><label for="f-notes-2460">Anything we should know?</label><textarea id="f-notes-2460" name="notes" rows="3" placeholder="Access needs, occasion, special requests..."></textarea><p class="field__error"></p></div>
+<button class="btn btn--primary btn--lg" type="submit">Book a table <svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<p class="form-note">Demo booking only. No table, room or appointment is reserved.</p><div class="form-success" data-form-success hidden role="status" tabindex="-1"><strong>Message received (demo only).</strong><p data-success-message>Thank you — your request passed validation. This is a front-end demo, so no real booking was made.</p></div>
+</form></div></div><div><div class="panel panel--soft"><h3>Find us</h3><p class="muted small"><svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 35 Orchard Street, Brooklyn, NY 11201</p><p class="muted small"><svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg> +1 (202) 555-0171</p><p class="muted small"><svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg> hello@aster.example</p><p class="muted small"><svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Open daily, 8 am – 10 pm (sample hours)</p><p class="hint">Demo contact details for this template.</p></div><div class="mt-3"><img src="../assets/images/story-6.svg" alt="Illustration of Aster Cafe welcome desk" class="" width="800" height="500" loading="lazy" decoding="async"></div></div></div></div></section><section class="section" id="contact"><div class="container-wide"><div class="section-head" data-reveal><div><p class="kicker">Contact</p><h2>Let’s start a conversation.</h2><p>Questions about Aster Cafe? Send a note and we will reply within two working days. All contact details on this page are fictional sample details.</p></div><div><a class="btn btn--ghost" href="mailto:hello@aster.example"><svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg> Email us directly</a></div></div><div class="contact-grid"><div data-reveal><div class="contact-list">
+<div class="contact-list__item"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Visit or write</strong><span>35 Orchard Street, Brooklyn, NY 11201</span></div></div>
+<div class="contact-list__item"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><div><strong>Email</strong><a href="mailto:hello@aster.example">hello@aster.example</a></div></div>
+<div class="contact-list__item"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg><div><strong>Phone</strong><a href="tel:+12025550171">+1 (202) 555-0171</a></div></div>
+<div class="contact-list__item"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>Hours</strong><span>Monday–Friday, 9 am–6 pm<br>Weekend replies may be slower.</span></div></div>
+</div><div class="panel panel--soft mt-3"><p class="eyebrow">Sample details</p><p class="small" style="margin:0">This is a fictional business. The address, phone number and email use reserved sample formats and exist only for this template demonstration.</p></div></div><div data-reveal><h2 style="font-size:1.6rem;margin-bottom:1rem">Send a message</h2><form class="form-card" data-form="contact" novalidate><div class="form-grid"><div class="field"><label for="f-name-2462">Full name *</label><input id="f-name-2462" name="name" type="text" placeholder="Your name" required autocomplete="name"><p class="field__error"></p></div><div class="field"><label for="f-email-2463">Email address *</label><input id="f-email-2463" name="email" type="email" placeholder="you@example.com" required autocomplete="email"><p class="field__error"></p></div><div class="field"><label for="f-phone-2464">Phone (optional)</label><input id="f-phone-2464" name="phone" type="tel" placeholder="+1 555 010 0100" autocomplete="tel"><p class="field__error"></p></div><div class="field"><label for="f-topic-2465">How can we help?</label><select id="f-topic-2465" name="topic"><option value="General question">General question</option><option value="Start a project">Start a project</option><option value="Booking or visit">Booking or visit</option><option value="Something else">Something else</option></select><p class="field__error"></p></div><div class="field"><label for="f-subject-2461">What is this about?</label><select id="f-subject-2461" name="subject"><option value="General question">General question</option><option value="Allergies or access needs">Allergies or access needs</option><option value="Group or private event">Group or private event</option><option value="Feedback">Feedback</option></select><p class="field__error"></p></div><div class="field field--full"><label for="f-message-2466">Your message *</label><textarea id="f-message-2466" name="message" rows="5" placeholder="Tell us a little about what you need..." required></textarea><p class="field__error"></p></div></div><button class="btn btn--primary btn--lg" type="submit">Send request <svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><p class="form-note">This is a front-end demo form. It validates in your browser and saves a copy to local storage only. Nothing is sent.</p><div class="form-success" data-form-success hidden role="status" tabindex="-1"><strong>Message received (demo only).</strong><p data-success-message>Thanks — your message passed validation. In a live site, this would reach the team inbox.</p></div></form></div></div></div></section><section class="section" id="faq"><div class="container"><div class="section-head" data-reveal><div><p class="kicker">Good to know</p><h2>Questions, answered.</h2></div><div><p>A few useful answers before you get in touch. Every demo form and booking on this site is front-end only.</p></div></div><div class="faq" data-accordion data-reveal><details open><summary>How do I take real bookings?</summary><div class="faq__body"><p>The booking forms are front-end demonstrations only. Connect them to your reservation system or a form service to receive real requests.</p></div></details><details><summary>Can I edit the menu or room list?</summary><div class="faq__body"><p>Yes. Menu items, room rows and prices are plain HTML. Update them directly or ask your developer to connect a small CMS.</p></div></details><details><summary>Do the filters show accurate availability?</summary><div class="faq__body"><p>Availability labels and sample counts are illustrative. Replace them with live data when you connect a booking engine.</p></div></details><details><summary>Are the food photographs included?</summary><div class="faq__body"><p>No stock photos are used. The artwork is original SVG illustration that you can replace with licensed photography of your venue.</p></div></details><details><summary>How do I change opening hours?</summary><div class="faq__body"><p>Edit the hours text in the contact section and footer. The “Open now” label in the cafe layout is sample copy.</p></div></details></div></div></section>
+</main>
+<footer class="site-footer footer--cta" data-watermark="Aster">
+<div class="container-wide footer__inner">
+<div class="footer-cta"><div><h2>Ready for the next step?</h2><p>Tell us what you are working on. We will reply with a clear next step within two working days.</p></div><a class="btn btn--light btn--lg" href="contact.html">Start a conversation <svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="footer__grid">
+  <div class="footer__brand">
+    <a class="brand" href="../index.html" aria-label="Aster Cafe home"><span class="brand__mark" aria-hidden="true">AC</span><span class="brand__name">Aster Cafe</span></a>
+    <p>Good food. Good company.</p>
+    <div class="footer__social"><a href="#" aria-label="Instagram" data-noop>IN</a><a href="#" aria-label="LinkedIn" data-noop>LI</a><a href="#" aria-label="YouTube" data-noop>YO</a></div>
+  </div>
+  <div class="footer__col"><h3>Explore</h3><ul><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div class="footer__col"><h3>More</h3><ul><li><a href="menu.html">Menu / Stay</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html#booking">Book a visit</a></li></ul></div>
+  <div class="footer__col footer__col--news" id="newsletter"><h3>Seasonal notes</h3><div class="footer__newsletter-title">Good mail, twice a month.</div>
+<p style="font-size:.84rem">Short notes, new work and useful things. No noise. Demo form — no email is sent.</p>
+<form class="newsletter-form" data-form="newsletter" novalidate>
+  <label class="sr-only" for="footer-email">Email address</label>
+  <input id="footer-email" name="email" type="email" placeholder="you@example.com" required>
+  <button class="btn btn--primary btn--sm" type="submit">Join</button>
+  <div class="form-success" data-form-success hidden><strong>You are on the list (demo).</strong> This form validated your email and saved it only in this browser.</div>
+</form></div>
+</div>
+
+<div class="footer__bottom"><p>© <span data-year>2027</span> Aster Cafe. Sample brand for template TD-TPL-271.</p><p>Demo contact details only · <a href="contact.html">Contact</a> · <a href="#top">Back to top</a></p></div>
+</div>
+</footer>
+<button class="to-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="toast" id="td-toast" role="status" aria-live="polite"></div>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

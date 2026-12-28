@@ -1,0 +1,18 @@
+Farhan Verma
+Product designer & front-end tinkerer
+hello@farhan.example · +1 (202) 555-0192 · 76 Willow Mews, Boise, ID 83702
+
+SAMPLE RESUME — replace this text with your own CV.
+
+EXPERIENCE
+2022–now   Senior role, sample studio — leading projects from brief to handover.
+2019–2022  Mid-level role, sample agency — design, build and client care.
+2017–2019  Junior role, sample company — foundations, craft and collaboration.
+
+EDUCATION
+2013–2017  BA, Sample University — interaction design and visual communication.
+
+SKILLS
+Strategy, research, prototyping, clear writing, accessible interfaces, calm delivery.
+
+This file is fictional demo content created for template TD-TPL-092.

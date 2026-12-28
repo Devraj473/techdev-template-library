@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart — Lune &amp; Ember | TD-TPL-160</title>
+<meta name="description" content="Cart page for Lune &amp; Ember, a premium Jewellery Store template (TD-TPL-160). Sample content with working front-end demo interactions.">
+<meta name="theme-color" content="#060915">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top" class="page-cart cat-ecommerce style-neon anim-scale cards-flat btns-soft pattern-neon density-compact " data-template="TD-TPL-160" data-page="cart" data-cat="ecommerce" data-mobile="drawer">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="pattern-layer" aria-hidden="true"></div>
+<header class="site-header header--split">
+
+<div class="header__inner container-wide">
+<a class="brand" href="../index.html" aria-label="Lune &amp; Ember home"><span class="brand__mark" aria-hidden="true">LE</span><span class="brand__name">Lune &amp; Ember</span></a>
+<nav class="primary-nav" aria-label="Primary"><ul class="nav-list"><li><a href="../index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<div class="header__actions"><a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1Z"/></svg><span class="count-badge" data-wishlist-count>0</span></a><a class="icon-btn" href="cart.html" aria-label="Cart"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg><span class="count-badge" data-cart-count>0</span></a><a class="btn btn--primary btn--sm header__cta" href="shop.html">Shop now <svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav"><span class="nav-toggle__bars" aria-hidden="true"></span><span class="sr-only">Open menu</span></button></div>
+</div>
+<div class="nav-panel" id="mobile-nav" aria-label="Mobile navigation">
+<p class="kicker">Menu</p>
+<ul class="nav-panel__links"><li><a href="../index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+<div class="nav-panel__actions"><a class="btn btn--primary" href="shop.html">Shop now</a><a class="btn btn--ghost" href="contact.html">Contact us</a></div>
+<div class="nav-panel__contact"><a href="mailto:hello@lune.example">hello@lune.example</a><a href="tel:+12025550160">+1 (202) 555-0160</a><p class="hint">Demo contact details for this template.</p></div>
+</div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container-wide"><div class="page-hero__inner"><div><nav aria-label="Breadcrumb"><ol class="breadcrumb"><li aria-current="page">Cart</li></ol></nav><p class="kicker">Your cart</p><h1>Your bag, saved in this browser.</h1><p>Quantities, coupon codes and checkout all work as a front-end demo. No payment is taken and no order is sent.</p></div></div></div></section><section class="section" style="padding-top:1.5rem"><div class="container-wide"><div class="btn-row" style="justify-content:flex-end;margin-bottom:1rem"><button class="link-btn" type="button" data-clear-cart>Clear cart</button><a class="link-btn" href="shop.html">Continue shopping →</a></div><div data-cart-root><div class="empty-state"><div class="empty-state__icon" aria-hidden="true">🛍</div><h2>Your cart is empty</h2><p>Explore the collection and add something you like.</p><a class="btn btn--primary" href="shop.html">Browse the shop</a></div></div><div data-checkout-success hidden tabindex="-1" class="form-success" role="status" aria-live="polite"></div><p class="hint mt-2">Demo code: <code>SAVE10</code> for 10% off. Cart data stays in this browser.</p></div></section><section class="section" id="faq"><div class="container"><div class="section-head" data-reveal><div><p class="kicker">Good to know</p><h2>Questions, answered.</h2></div><div><p>A few useful answers before you get in touch. Every demo form and booking on this site is front-end only.</p></div></div><div class="faq" data-accordion data-reveal><details open><summary>Is the cart connected to a payment provider?</summary><div class="faq__body"><p>No. The cart, coupon, wishlist and checkout are front-end demonstrations using localStorage. No payment is taken.</p></div></details><details><summary>How do I add a new product?</summary><div class="faq__body"><p>Add a product entry to the TD_PRODUCTS list in js/script.js and a matching card to shop.html. Product detail and cart pages read from that list.</p></div></details><details><summary>Do the product filters work on my own catalogue?</summary><div class="faq__body"><p>Yes. They filter the product cards by the data attributes on each card in the browser.</p></div></details><details><summary>What does the coupon code do?</summary><div class="faq__body"><p>SAVE10 applies a 10% demo discount to the cart summary. Change the codes in the TD_STORE settings inside js/script.js.</p></div></details></div></div></section>
+</main>
+<footer class="site-footer footer--cta" data-watermark="Lune">
+<div class="container-wide footer__inner">
+<div class="footer-cta"><div><h2>Ready for the next step?</h2><p>Tell us what you are working on. We will reply with a clear next step within two working days.</p></div><a class="btn btn--light btn--lg" href="shop.html">Start a conversation <svg class="icon icon--sm" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="footer__grid">
+  <div class="footer__brand">
+    <a class="brand" href="../index.html" aria-label="Lune &amp; Ember home"><span class="brand__mark" aria-hidden="true">LE</span><span class="brand__name">Lune &amp; Ember</span></a>
+    <p>Modern heirlooms for ordinary days.</p>
+    <div class="footer__social"><a href="#" aria-label="Instagram" data-noop>IN</a><a href="#" aria-label="Pinterest" data-noop>PI</a><a href="#" aria-label="Journal" data-noop>JO</a></div>
+  </div>
+  <div class="footer__col"><h3>Explore</h3><ul><li><a href="shop.html">Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div class="footer__col"><h3>More</h3><ul><li><a href="shop.html">Shop all</a></li><li><a href="cart.html">Cart</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="contact.html#faq">Shipping &amp; returns</a></li></ul></div>
+  <div class="footer__col footer__col--news" id="newsletter"><h3>Good mail, twice a month.</h3><div class="footer__newsletter-title">Good mail, twice a month.</div>
+<p style="font-size:.84rem">Short notes, new work and useful things. No noise. Demo form — no email is sent.</p>
+<form class="newsletter-form" data-form="newsletter" novalidate>
+  <label class="sr-only" for="footer-email">Email address</label>
+  <input id="footer-email" name="email" type="email" placeholder="you@example.com" required>
+  <button class="btn btn--primary btn--sm" type="submit">Join</button>
+  <div class="form-success" data-form-success hidden><strong>You are on the list (demo).</strong> This form validated your email and saved it only in this browser.</div>
+</form></div>
+</div>
+
+<div class="footer__bottom"><p>© <span data-year>2027</span> Lune &amp; Ember. Sample brand for template TD-TPL-160.</p><p>Demo contact details only · <a href="contact.html">Contact</a> · <a href="#top">Back to top</a></p></div>
+</div>
+</footer>
+<button class="to-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="toast" id="td-toast" role="status" aria-live="polite"></div>
+<script src="../js/main.js" defer></script>
+</body>
+</html>
