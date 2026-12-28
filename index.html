@@ -1,88 +1,252 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore free HTML, CSS and JavaScript templates from Tech.Dev.">
   <title>Tech.Dev Template Library</title>
   <style>
+    :root {
+      --page: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 40px 20px;
-      font-family: Arial, sans-serif;
-      background: #f5f7fb;
-      color: #202938;
+      padding: 40px 20px 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--page);
+      color: var(--text);
     }
-    main { max-width: 950px; margin: auto; }
-    h1 { font-size: 36px; }
-    p { color: #64748b; line-height: 1.7; }
-    .categories {
+    .container { width: min(1150px, 100%); margin: 0 auto; }
+    header { margin-bottom: 28px; }
+    h1 { margin: 0 0 12px; font-size: clamp(28px, 4vw, 42px); }
+    .intro { margin: 0; color: var(--muted); line-height: 1.7; }
+    .toolbar {
+      display: flex;
+      gap: 12px;
+      margin: 26px 0 20px;
+      flex-wrap: wrap;
+    }
+    #search {
+      flex: 1 1 260px;
+      min-width: 0;
+      padding: 13px 15px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: white;
+      font-size: 15px;
+    }
+    .count { color: var(--muted); align-self: center; font-size: 14px; }
+    .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 18px;
-      margin-top: 30px;
     }
     .card {
-      background: white;
-      padding: 24px;
-      border-radius: 12px;
-      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      min-height: 190px;
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, .03);
     }
-    a {
+    .card h2 { margin: 0 0 10px; font-size: 19px; overflow-wrap: anywhere; }
+    .card p { margin: 0 0 18px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; }
+    .button {
       display: inline-block;
-      margin-top: 12px;
-      color: #2563eb;
-      font-weight: bold;
+      padding: 10px 13px;
+      border-radius: 8px;
+      background: var(--primary);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
       text-decoration: none;
     }
-    footer { margin-top: 45px; font-size: 13px; color: #64748b; }
+    .button:hover { background: var(--primary-hover); }
+    .button.secondary {
+      color: var(--primary);
+      background: #eff6ff;
+    }
+    .button.secondary:hover { background: #dbeafe; }
+    #status { margin: 22px 0; color: var(--muted); line-height: 1.6; }
+    .error { color: #b91c1c !important; }
+    .empty {
+      padding: 28px;
+      border: 1px dashed #cbd5e1;
+      border-radius: 12px;
+      color: var(--muted);
+      text-align: center;
+      grid-column: 1 / -1;
+    }
+    footer { margin-top: 42px; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 700; }
+    @media (max-width: 520px) {
+      body { padding: 28px 15px; }
+      .grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Tech.Dev Template Library</h1>
-    <p>
-      Explore free HTML, CSS and JavaScript website templates
-      by Tech.Dev. Browse categories and open working previews.
-    </p>
+  <main class="container">
+    <header>
+      <h1>Tech.Dev Template Library</h1>
+      <p class="intro">
+        Explore free HTML, CSS and JavaScript templates by Tech.Dev.
+        Browse the collection, search by template name and open live previews.
+      </p>
+    </header>
 
-    <section class="categories">
-      <div class="card">
-        <h2>Website Templates zip Files</h2>
-        <p>All templates zip files.</p>
-        <a href="./1 All Templates Zip Files/">Explore Templates →</a>
-      </div>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search templates..." aria-label="Search templates">
+      <span class="count" id="count">Loading templates…</span>
+    </div>
 
-      <div class="card">
-        <h2>Website Templates</h2>
-        <p>Explore landing pages, business websites and portfolios.</p>
-        <a href="./Website-Templates/">Explore Templates →</a>
-      </div>
-
-        <div class="card">
-        <h2>Website Templates</h2>
-        <p>Explore landing pages, business websites and portfolios.</p>
-        <a href="./Website-Templates/">Explore Templates →</a>
-      </div>
-
-      <div class="card">
-        <h2>Admin Dashboard Templates</h2>
-        <p>Explore dashboard and administration interfaces.</p>
-        <a href="./Admin-Dashboard-Templates/">Explore Templates →</a>
-      </div>
-
-      <div class="card">
-        <h2>Ecommerce Templates</h2>
-        <p>Explore online store and shopping website designs.</p>
-        <a href="./Ecommerce-Templates/">Explore Templates →</a>
-      </div>
-    </section>
+    <p id="status" role="status">Connecting to the public GitHub repository…</p>
+    <section class="grid" id="templates" aria-live="polite"></section>
 
     <footer>
       © 2026 Tech.Dev by Devraj Chauhan |
       <a href="https://devrajchauhan.com">Tech.Dev</a>
     </footer>
   </main>
+
+  <script>
+    /*
+      IMPORTANT: Replace these three values with your GitHub details.
+      Example:
+      const GITHUB_OWNER = "devrajchauhan";
+      const REPOSITORY = "techdev-template-library";
+      const BRANCH = "main";
+    */
+    const GITHUB_OWNER = "YOUR-GITHUB-USERNAME";
+    const REPOSITORY = "YOUR-REPOSITORY-NAME";
+    const BRANCH = "main";
+
+    const grid = document.getElementById("templates");
+    const status = document.getElementById("status");
+    const search = document.getElementById("search");
+    const count = document.getElementById("count");
+
+    let templateFolders = [];
+
+    function titleFromFolder(name) {
+      return name
+        .replace(/[-_]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+        .replace(/\b\w/g, letter => letter.toUpperCase());
+    }
+
+    function render(items) {
+      grid.innerHTML = "";
+      count.textContent = `${items.length} template${items.length === 1 ? "" : "s"}`;
+
+      if (!items.length) {
+        grid.innerHTML = '<div class="empty">No matching templates found.</div>';
+        return;
+      }
+
+      for (const folder of items) {
+        const previewUrl =
+          `https://${GITHUB_OWNER}.github.io/${REPOSITORY}/` +
+          `${encodeURIComponent(folder.name)}/`;
+
+        const sourceUrl = folder.html_url;
+
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const heading = document.createElement("h2");
+        heading.textContent = titleFromFolder(folder.name);
+
+        const description = document.createElement("p");
+        description.textContent = "Open the live template preview or browse its source files.";
+
+        const actions = document.createElement("div");
+        actions.className = "actions";
+
+        const preview = document.createElement("a");
+        preview.className = "button";
+        preview.href = previewUrl;
+        preview.target = "_blank";
+        preview.rel = "noopener";
+        preview.textContent = "Live Preview";
+
+        const source = document.createElement("a");
+        source.className = "button secondary";
+        source.href = sourceUrl;
+        source.target = "_blank";
+        source.rel = "noopener";
+        source.textContent = "View Files";
+
+        actions.append(preview, source);
+        card.append(heading, description, actions);
+        grid.appendChild(card);
+      }
+    }
+
+    async function loadTemplates() {
+      if (GITHUB_OWNER.startsWith("YOUR-") || REPOSITORY.startsWith("YOUR-")) {
+        status.className = "error";
+        status.textContent = "Setup required: edit GITHUB_OWNER and REPOSITORY in this file, then publish it again.";
+        count.textContent = "Not configured";
+        return;
+      }
+
+      const apiUrl =
+        `https://api.github.com/repos/${GITHUB_OWNER}/${REPOSITORY}/contents/` +
+        `?ref=${encodeURIComponent(BRANCH)}`;
+
+      try {
+        const response = await fetch(apiUrl, {
+          headers: { "Accept": "application/vnd.github+json" }
+        });
+
+        if (!response.ok) {
+          throw new Error(
+            response.status === 404
+              ? "Repository, branch or path not found. Check the GitHub username, repository name and branch."
+              : `GitHub returned HTTP ${response.status}. Try again later.`
+          );
+        }
+
+        const contents = await response.json();
+
+        // Each template must be a folder directly inside the repository root.
+        // The root index.html and other files are automatically excluded.
+        templateFolders = contents
+          .filter(item => item.type === "dir" && !item.name.startsWith("."))
+          .sort((a, b) => a.name.localeCompare(b.name));
+
+        status.textContent = templateFolders.length
+          ? `Found ${templateFolders.length} template folders in your repository.`
+          : "No template folders were found at the repository root.";
+
+        render(templateFolders);
+      } catch (error) {
+        status.className = "error";
+        status.textContent = `Could not load templates: ${error.message}`;
+        count.textContent = "Unable to load";
+      }
+    }
+
+    search.addEventListener("input", () => {
+      const query = search.value.trim().toLowerCase();
+      render(templateFolders.filter(folder =>
+        titleFromFolder(folder.name).toLowerCase().includes(query)
+      ));
+    });
+
+    loadTemplates();
+  </script>
 </body>
 </html>
