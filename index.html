@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech.Dev Template Library</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #202938;
+    }
+    main { max-width: 950px; margin: auto; }
+    h1 { font-size: 36px; }
+    p { color: #64748b; line-height: 1.7; }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+    }
+    a {
+      display: inline-block;
+      margin-top: 12px;
+      color: #2563eb;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    footer { margin-top: 45px; font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tech.Dev Template Library</h1>
+    <p>
+      Explore free HTML, CSS and JavaScript website templates
+      by Tech.Dev. Browse categories and open working previews.
+    </p>
+
+    <section class="categories">
+      <div class="card">
+        <h2>Website Templates</h2>
+        <p>Explore landing pages, business websites and portfolios.</p>
+        <a href="./Website-Templates/">Explore Templates →</a>
+      </div>
+
+      <div class="card">
+        <h2>Admin Dashboard Templates</h2>
+        <p>Explore dashboard and administration interfaces.</p>
+        <a href="./Admin-Dashboard-Templates/">Explore Templates →</a>
+      </div>
+
+      <div class="card">
+        <h2>Ecommerce Templates</h2>
+        <p>Explore online store and shopping website designs.</p>
+        <a href="./Ecommerce-Templates/">Explore Templates →</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Tech.Dev by Devraj Chauhan |
+      <a href="https://devrajchauhan.com">Tech.Dev</a>
+    </footer>
+  </main>
+</body>
+</html>
